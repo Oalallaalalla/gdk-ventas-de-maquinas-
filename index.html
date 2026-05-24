@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TitanMaq Capital: plataforma corporativa premium para venta de camiones, volquetes, tractores, excavadoras, retroexcavadoras y maquinaria pesada industrial en Peru."
+    />
+    <meta
+      name="keywords"
+      content="camiones, maquinaria pesada, excavadoras, volquetes, tractores, venta de maquinaria, Peru, equipo industrial"
+    />
+    <meta name="author" content="TitanMaq Capital" />
+    <meta property="og:title" content="TitanMaq Capital | Camiones y Maquinaria Pesada" />
+    <meta
+      property="og:description"
+      content="Inventario corporativo premium de camiones, maquinaria pesada y unidades industriales listas para obra, mineria y transporte."
+    />
+    <meta property="og:type" content="website" />
+    <title>TitanMaq Capital | Camiones y Maquinaria Pesada</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=filters-fix" />
+  </head>
+  <body>
+    <div class="loader" aria-label="Cargando sitio">
+      <div class="loader-mark">
+        <span></span>
+        <strong>TM</strong>
+      </div>
+      <p>Inicializando plataforma industrial</p>
+    </div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="TitanMaq Capital inicio">
+        <span class="brand-emblem">TM</span>
+        <span>
+          <strong>TitanMaq</strong>
+          <small>Capital Industrial</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegacion principal">
+        <a href="index.html">Inicio</a>
+        <div class="mega-trigger">
+          <a href="productos.html">Inventario</a>
+          <div class="mega-menu">
+            <div>
+              <span class="eyebrow">Categorias</span>
+              <a href="productos.html?categoria=Camiones">Camiones de carga</a>
+              <a href="productos.html?categoria=Volquetes">Volquetes mineros</a>
+              <a href="productos.html?categoria=Excavadoras">Excavadoras</a>
+              <a href="productos.html?categoria=Retroexcavadoras">Retroexcavadoras</a>
+            </div>
+            <div>
+              <span class="eyebrow">Soluciones</span>
+              <a href="#empresa">Financiamiento corporativo</a>
+              <a href="#empresa">Inspeccion tecnica</a>
+              <a href="#contacto">Postventa nacional</a>
+              <a href="#contacto">Logistica de entrega</a>
+            </div>
+            <div class="mega-feature">
+              <span>Unidad destacada</span>
+              <strong>Volquete Scania G460 8x4</strong>
+              <p>Configuracion minera, listo para operacion severa.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#empresa">Empresa</a>
+        <a href="#marcas">Marcas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <form class="header-search" data-search-form action="productos.html" method="get">
+        <button class="search-submit" type="submit" aria-label="Buscar maquinaria">
+          <i data-lucide="search"></i>
+        </button>
+        <input type="search" name="buscar" placeholder="Buscar excavadora, volquete..." aria-label="Buscar maquinaria" />
+      </form>
+
+      <a class="btn btn-primary quote-btn" href="#contacto">
+        <i data-lucide="send"></i>
+        Cotizar
+      </a>
+
+      <button class="icon-btn menu-toggle" data-menu-toggle aria-label="Abrir menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </header>
+
+    <aside class="mobile-panel" data-mobile-panel aria-label="Menu movil">
+      <button class="icon-btn close-panel" data-menu-close aria-label="Cerrar menu">
+        <i data-lucide="x"></i>
+      </button>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Inventario</a>
+      <a href="#empresa">Empresa</a>
+      <a href="#marcas">Marcas</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-primary" href="#contacto">Cotizar unidad</a>
+    </aside>
+
+    <main>
+      <section class="hero cinematic-hero" id="inicio">
+        <video
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.unsplash.com/photo-1751054631354-a42bd7609d75?auto=format&fit=crop&w=2200&q=80"
+        >
+          <source src="https://www.pexels.com/download/video/31130619/" type="video/mp4" />
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-content section-shell">
+          <div class="hero-copy" data-reveal>
+            <span class="eyebrow">Venta corporativa de maquinaria pesada</span>
+            <h1>Potencia industrial para obras criticas.</h1>
+            <p>
+              Camiones, volquetes, tractores y maquinaria pesada inspeccionada para mineria,
+              construccion, agroindustria y transporte nacional.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary magnetic" href="productos.html">
+                <i data-lucide="truck"></i>
+                Ver inventario
+              </a>
+              <a class="btn btn-ghost magnetic" href="#contacto">
+                <i data-lucide="phone-call"></i>
+                Asesor comercial
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-panel glass-panel" data-reveal>
+            <span>Operacion certificada</span>
+            <strong>+1,280</strong>
+            <p>unidades comercializadas en proyectos de alto tonelaje.</p>
+            <div class="panel-meter">
+              <span></span>
+            </div>
+          </div>
+
+          <div class="hero-stats" data-reveal>
+            <article>
+              <strong data-counter="15">0</strong>
+              <span>Años de experiencia</span>
+            </article>
+            <article>
+              <strong data-counter="38">0</strong>
+              <span>Marcas evaluadas</span>
+            </article>
+            <article>
+              <strong data-counter="24">0</strong>
+              <span>Horas para preaprobacion</span>
+            </article>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#catalogo" aria-label="Ir al catalogo">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="section-shell categories-section" data-reveal>
+        <div class="section-heading">
+          <span class="eyebrow">Division comercial</span>
+          <h2>Inventario por linea operativa</h2>
+          <p>Una arquitectura de compra pensada para equipos de gerencia, operaciones y mantenimiento.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-tile" href="productos.html?categoria=Camiones">
+            <i data-lucide="truck"></i>
+            <strong>Camiones</strong>
+            <span>Tractos, carga pesada, rutas nacionales</span>
+          </a>
+          <a class="category-tile" href="productos.html?categoria=Excavadoras">
+            <i data-lucide="construction"></i>
+            <strong>Excavadoras</strong>
+            <span>Oruga, brazo largo, movimiento de tierra</span>
+          </a>
+          <a class="category-tile" href="productos.html?categoria=Volquetes">
+            <i data-lucide="container"></i>
+            <strong>Volquetes</strong>
+            <span>Configuracion minera 6x4 y 8x4</span>
+          </a>
+          <a class="category-tile" href="productos.html?categoria=Tractores">
+            <i data-lucide="tractor"></i>
+            <strong>Tractores</strong>
+            <span>Agroindustria, nivelacion y fuerza de arrastre</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="inventory-band" id="catalogo">
+        <div class="section-shell">
+          <div class="section-heading split-heading" data-reveal>
+            <div>
+              <span class="eyebrow">Catalogo profesional</span>
+              <h2>Unidades destacadas listas para inspeccion</h2>
+            </div>
+            <a class="btn btn-ghost" href="productos.html">
+              Todo el catalogo
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+          <div class="home-inventory-grid" data-featured-products></div>
+        </div>
+      </section>
+
+      <section class="section-shell corporate-section" id="empresa">
+        <div class="corporate-media" data-reveal>
+          <img
+            src="https://images.unsplash.com/photo-1652303713917-2666b8bee507?auto=format&fit=crop&w=1500&q=80"
+            alt="Excavadora industrial inspeccionada en obra"
+            loading="lazy"
+          />
+          <div class="inspection-card glass-panel">
+            <i data-lucide="shield-check"></i>
+            <strong>Inspeccion 360</strong>
+            <span>Motor, transmision, hidraulica, chasis y documentacion.</span>
+          </div>
+        </div>
+        <div class="corporate-copy" data-reveal>
+          <span class="eyebrow">Empresa</span>
+          <h2>Ingenieria comercial para activos de alto valor.</h2>
+          <p>
+            Somos una compania especializada en abastecimiento, evaluacion y venta de maquinaria pesada.
+            Integramos inventario, financiamiento, peritaje mecanico y logistica para que cada compra
+            avance con rigor corporativo.
+          </p>
+          <div class="mission-grid">
+            <article>
+              <h3>Mision</h3>
+              <p>Conectar empresas con activos confiables, rentables y listos para producir.</p>
+            </article>
+            <article>
+              <h3>Vision</h3>
+              <p>Ser la plataforma lider de maquinaria industrial premium en la region andina.</p>
+            </article>
+            <article>
+              <h3>Valores</h3>
+              <p>Transparencia tecnica, velocidad comercial, respaldo postventa y criterio financiero.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="brand-strip" id="marcas" aria-label="Marcas">
+        <div class="brand-track">
+          <span>CATERPILLAR</span>
+          <span>VOLVO TRUCKS</span>
+          <span>KOMATSU</span>
+          <span>SCANIA</span>
+          <span>MERCEDES-BENZ</span>
+          <span>SHACMAN</span>
+          <span>HYUNDAI</span>
+          <span>JOHN DEERE</span>
+          <span>CATERPILLAR</span>
+          <span>VOLVO TRUCKS</span>
+          <span>KOMATSU</span>
+          <span>SCANIA</span>
+        </div>
+      </section>
+
+      <section class="section-shell testimonials-section">
+        <div class="section-heading" data-reveal>
+          <span class="eyebrow">Clientes industriales</span>
+          <h2>Decisiones de compra con respaldo real</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card" data-reveal>
+            <div class="stars">★★★★★</div>
+            <p>
+              "La inspeccion fue clara, rapida y con documentacion completa. En una semana teniamos el
+              volquete operando en cantera."
+            </p>
+            <div>
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Cliente minero" loading="lazy" />
+              <span><strong>Alvaro Rios</strong><small>Gerente de Operaciones</small></span>
+            </div>
+          </article>
+          <article class="testimonial-card" data-reveal>
+            <div class="stars">★★★★★</div>
+            <p>
+              "Nos ayudaron a comparar potencia, horas, historial y costo de financiamiento sin presion
+              comercial. Muy buen nivel."
+            </p>
+            <div>
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Cliente construccion" loading="lazy" />
+              <span><strong>Mariana Salas</strong><small>Directora de Proyectos</small></span>
+            </div>
+          </article>
+          <article class="testimonial-card" data-reveal>
+            <div class="stars">★★★★★</div>
+            <p>
+              "Compramos una excavadora para obra vial. La ficha tecnica y el video de prueba hicieron
+              la aprobacion interna mucho mas facil."
+            </p>
+            <div>
+              <img src="https://randomuser.me/api/portraits/men/74.jpg" alt="Cliente vial" loading="lazy" />
+              <span><strong>Carlos Benavides</strong><small>Jefe de Maquinaria</small></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacto">
+        <div class="section-shell contact-grid">
+          <div class="contact-copy" data-reveal>
+            <span class="eyebrow">Cotizacion profesional</span>
+            <h2>Solicita evaluacion comercial en menos de 24 horas.</h2>
+            <p>
+              Indicanos el tipo de unidad, presupuesto y ubicacion de operacion. Un asesor prepara
+              alternativas con ficha tecnica, financiamiento y disponibilidad.
+            </p>
+            <div class="contact-list">
+              <span><i data-lucide="map-pin"></i> Panamericana Sur Km 22.5, Villa El Salvador</span>
+              <span><i data-lucide="clock"></i> Lunes a sabado: 09:00 - 18:00</span>
+              <span><i data-lucide="phone"></i> +51 950 920 030</span>
+            </div>
+          </div>
+          <form class="contact-form glass-panel" data-quote-form data-reveal>
+            <label>
+              Nombre completo
+              <input type="text" name="nombre" placeholder="Ej. Diego Ramirez" required />
+            </label>
+            <label>
+              Empresa
+              <input type="text" name="empresa" placeholder="Nombre de la compania" />
+            </label>
+            <label>
+              Unidad de interes
+              <select name="unidad">
+                <option>Volquete 8x4</option>
+                <option>Excavadora de oruga</option>
+                <option>Tracto camion</option>
+                <option>Retroexcavadora</option>
+                <option>Tractor industrial</option>
+              </select>
+            </label>
+            <label>
+              Mensaje
+              <textarea name="mensaje" placeholder="Cuéntanos presupuesto, ubicacion y fecha estimada"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">
+              <i data-lucide="send"></i>
+              Enviar solicitud
+            </button>
+            <p class="form-status" data-form-status></p>
+          </form>
+        </div>
+        <div class="map-frame" aria-label="Mapa de ubicacion">
+          <iframe
+            title="Ubicacion TitanMaq Capital"
+            loading="lazy"
+            src="https://www.google.com/maps?q=Panamericana%20Sur%20Km%2022.5%20Villa%20El%20Salvador%20Peru&output=embed"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/51950920030?text=Hola,%20quiero%20cotizar%20maquinaria%20pesada"
+      target="_blank"
+      rel="noopener"
+      aria-label="Cotizar por WhatsApp"
+    >
+      <i data-lucide="message-circle"></i>
+    </a>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-emblem">TM</span>
+            <span><strong>TitanMaq</strong><small>Capital Industrial</small></span>
+          </a>
+          <p>Venta corporativa de camiones y maquinaria pesada con inspeccion tecnica y respaldo nacional.</p>
+        </div>
+        <div>
+          <h3>Mapa web</h3>
+          <a href="index.html">Inicio</a>
+          <a href="productos.html">Inventario</a>
+          <a href="#empresa">Empresa</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div>
+          <h3>Lineas</h3>
+          <a href="productos.html?categoria=Camiones">Camiones</a>
+          <a href="productos.html?categoria=Volquetes">Volquetes</a>
+          <a href="productos.html?categoria=Excavadoras">Excavadoras</a>
+          <a href="productos.html?categoria=Tractores">Tractores</a>
+        </div>
+        <form class="newsletter">
+          <h3>Newsletter industrial</h3>
+          <div>
+            <input type="email" placeholder="correo@empresa.com" aria-label="Correo para newsletter" />
+            <button class="icon-btn" type="submit" aria-label="Suscribirme">
+              <i data-lucide="arrow-right"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright 2026 TitanMaq Capital. Todos los derechos reservados.</span>
+        <span>RUC 20609999991 | Lima, Peru</span>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="app.js?v=keyboard-sound2"></script>
+  </body>
+</html>

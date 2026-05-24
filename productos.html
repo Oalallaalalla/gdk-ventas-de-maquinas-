@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Catalogo filtrable de camiones, volquetes, excavadoras, tractores y maquinaria pesada industrial con ficha tecnica, precio, estado y potencia."
+    />
+    <meta name="keywords" content="catalogo maquinaria pesada, camiones usados, volquetes, excavadoras, tractores" />
+    <meta name="author" content="TitanMaq Capital" />
+    <meta property="og:title" content="Inventario | TitanMaq Capital" />
+    <meta property="og:type" content="website" />
+    <title>Inventario profesional | TitanMaq Capital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=filters-fix" />
+  </head>
+  <body>
+    <div class="loader" aria-label="Cargando sitio">
+      <div class="loader-mark"><span></span><strong>TM</strong></div>
+      <p>Cargando inventario industrial</p>
+    </div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="TitanMaq Capital inicio">
+        <span class="brand-emblem">TM</span>
+        <span><strong>TitanMaq</strong><small>Capital Industrial</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegacion principal">
+        <a href="index.html">Inicio</a>
+        <div class="mega-trigger">
+          <a href="productos.html">Inventario</a>
+          <div class="mega-menu">
+            <div>
+              <span class="eyebrow">Categorias</span>
+              <a href="productos.html?categoria=Camiones">Camiones</a>
+              <a href="productos.html?categoria=Volquetes">Volquetes</a>
+              <a href="productos.html?categoria=Excavadoras">Excavadoras</a>
+              <a href="productos.html?categoria=Retroexcavadoras">Retroexcavadoras</a>
+            </div>
+            <div>
+              <span class="eyebrow">Filtros rapidos</span>
+              <a href="productos.html?estado=Nuevo">Unidades nuevas</a>
+              <a href="productos.html?estado=Certificado">Certificadas</a>
+              <a href="productos.html?marca=Volvo">Volvo</a>
+              <a href="productos.html?marca=Scania">Scania</a>
+            </div>
+            <div class="mega-feature">
+              <span>Stock activo</span>
+              <strong>Entrega inmediata</strong>
+              <p>Unidades con validacion tecnica, documentacion y opciones de credito.</p>
+            </div>
+          </div>
+        </div>
+        <a href="index.html#empresa">Empresa</a>
+        <a href="index.html#marcas">Marcas</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+      <form class="header-search" data-search-form action="productos.html" method="get">
+        <button class="search-submit" type="submit" aria-label="Buscar maquinaria">
+          <i data-lucide="search"></i>
+        </button>
+        <input type="search" name="buscar" placeholder="Buscar por modelo o marca" aria-label="Buscar maquinaria" />
+      </form>
+      <a class="btn btn-primary quote-btn" href="index.html#contacto"><i data-lucide="send"></i>Cotizar</a>
+      <button class="icon-btn menu-toggle" data-menu-toggle aria-label="Abrir menu"><i data-lucide="menu"></i></button>
+    </header>
+
+    <aside class="mobile-panel" data-mobile-panel aria-label="Menu movil">
+      <button class="icon-btn close-panel" data-menu-close aria-label="Cerrar menu"><i data-lucide="x"></i></button>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Inventario</a>
+      <a href="index.html#empresa">Empresa</a>
+      <a href="index.html#contacto">Contacto</a>
+      <a class="btn btn-primary" href="index.html#contacto">Cotizar unidad</a>
+    </aside>
+
+    <main>
+      <section class="page-hero inventory-hero">
+        <div class="section-shell">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Inicio</a>
+            <span>/</span>
+            <strong>Inventario</strong>
+          </nav>
+          <div class="page-hero-content" data-reveal>
+            <span class="eyebrow">Stock industrial</span>
+            <h1>Catalogo profesional de camiones y maquinaria pesada.</h1>
+            <p>
+              Filtra por marca, categoria, año, condicion y rango de inversion. Cada unidad
+              cuenta con ficha tecnica y pagina individual.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell catalog-layout">
+        <aside class="filters-panel glass-panel" data-reveal>
+          <div class="filters-title">
+            <h2>Filtros</h2>
+            <button class="text-btn" type="button" data-reset-filters>Limpiar</button>
+          </div>
+          <label>
+            Buscar
+            <input type="search" data-filter="search" placeholder="Modelo, marca, categoria" />
+          </label>
+          <label>
+            Marca
+            <select data-filter="brand">
+              <option value="">Todas</option>
+            </select>
+          </label>
+          <label>
+            Categoria
+            <select data-filter="category">
+              <option value="">Todas</option>
+            </select>
+          </label>
+          <label>
+            Condicion
+            <select data-filter="condition">
+              <option value="">Todas</option>
+            </select>
+          </label>
+          <label>
+            Año minimo
+            <input type="range" min="2011" max="2026" value="2011" data-filter="year" />
+            <span class="range-value" data-year-output>2011</span>
+          </label>
+          <label>
+            Precio maximo
+            <input type="range" min="50000" max="320000" step="10000" value="320000" data-filter="price" />
+            <span class="range-value" data-price-output>Hasta US$ 320,000</span>
+          </label>
+          <label>
+            Tipo de maquinaria
+            <select data-filter="type">
+              <option value="">Todos</option>
+            </select>
+          </label>
+        </aside>
+
+        <div class="catalog-content">
+          <div class="catalog-toolbar" data-reveal>
+            <div>
+              <span class="eyebrow">Resultados</span>
+              <h2><span data-result-count>0</span> unidades disponibles</h2>
+            </div>
+            <label>
+              Ordenar
+              <select data-sort>
+                <option value="featured">Relevancia</option>
+                <option value="priceAsc">Precio menor</option>
+                <option value="priceDesc">Precio mayor</option>
+                <option value="yearDesc">Año reciente</option>
+              </select>
+            </label>
+          </div>
+          <div class="product-grid" data-products-grid></div>
+          <div class="empty-state" data-empty-state>
+            <i data-lucide="search-x"></i>
+            <h3>No encontramos unidades con esos filtros</h3>
+            <p>Prueba ampliar el rango de precio o quitar algun filtro de marca.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/51950920030?text=Hola,%20quiero%20cotizar%20maquinaria%20pesada"
+      target="_blank"
+      rel="noopener"
+      aria-label="Cotizar por WhatsApp"
+    >
+      <i data-lucide="message-circle"></i>
+    </a>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-emblem">TM</span>
+            <span><strong>TitanMaq</strong><small>Capital Industrial</small></span>
+          </a>
+          <p>Inventario corporativo de unidades industriales listas para producir.</p>
+        </div>
+        <div>
+          <h3>Compra</h3>
+          <a href="productos.html?categoria=Camiones">Camiones</a>
+          <a href="productos.html?categoria=Volquetes">Volquetes</a>
+          <a href="productos.html?categoria=Excavadoras">Excavadoras</a>
+          <a href="productos.html?categoria=Tractores">Tractores</a>
+        </div>
+        <div>
+          <h3>Soporte</h3>
+          <a href="index.html#contacto">Cotizacion</a>
+          <a href="index.html#empresa">Inspeccion</a>
+          <a href="index.html#contacto">Financiamiento</a>
+          <a href="index.html#contacto">Postventa</a>
+        </div>
+        <form class="newsletter">
+          <h3>Alertas de stock</h3>
+          <div>
+            <input type="email" placeholder="correo@empresa.com" aria-label="Correo para alertas" />
+            <button class="icon-btn" type="submit" aria-label="Suscribirme"><i data-lucide="arrow-right"></i></button>
+          </div>
+        </form>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright 2026 TitanMaq Capital.</span>
+        <span>Venta de maquinaria pesada en Peru.</span>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script src="app.js?v=keyboard-sound2"></script>
+  </body>
+</html>
